@@ -3,25 +3,31 @@
     <url>
         <loc>https://hughesandsons.com/</loc>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-seal1/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-crack1/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-stripe1/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-before1/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/4.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-seal2/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/5.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-stripe2/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/6.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/hs-repair1/600/900</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/7.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://hughesandsons.com/images/before-after/1-after.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://hughesandsons.com/images/before-after/1-before.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -57,52 +63,58 @@
     <url>
         <loc>https://hughesandsons.com/gallery</loc>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt1/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt2/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt3/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt4/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt5/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt6/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt7/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/5.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt8/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/6.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt9/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/8.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt10/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt11/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/asphalt12/800/600</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/vid1/800/450</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/4.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/vid2/800/450</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/7.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/vid3/800/450</image:loc>
+            <image:loc>https://hughesandsons.com/images/before-after/1-before.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://picsum.photos/seed/vid4/800/450</image:loc>
+            <image:loc>https://hughesandsons.com/images/before-after/1-after.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://hughesandsons.com/images/before-after/2-before.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://hughesandsons.com/images/before-after/2-after.jpg</image:loc>
         </image:image>
     </url>
     <url>
@@ -153,92 +165,92 @@
     <url>
         <loc>https://hughesandsons.com/services/asphalt-repair</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Asphalt+Repair+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/6.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Asphalt+Repair+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Asphalt+Repair+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Asphalt+Repair+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/4.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://hughesandsons.com/services/commercial-crack-filling</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Crack+Filling+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Crack+Filling+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Crack+Filling+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/crack filling/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Crack+Filling+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/6.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://hughesandsons.com/services/commercial-sealcoating</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Sealcoating+Project+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Sealcoating+Project+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Sealcoating+Project+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/sealcoating/3.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Sealcoating+Project+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/1.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://hughesandsons.com/services/hoa-maintenance</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=HOA+Project+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=HOA+Project+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/5.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=HOA+Project+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/7.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=HOA+Project+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/8.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://hughesandsons.com/services/line-striping</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/eab308?text=Line+Striping+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/4.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/eab308?text=Line+Striping+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/2.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/eab308?text=Line+Striping+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/1.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/eab308?text=Line+Striping+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/3.jpg</image:loc>
         </image:image>
     </url>
     <url>
         <loc>https://hughesandsons.com/services/residential</loc>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Residential+1</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/5.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Residential+2</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/7.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Residential+3</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/8.jpg</image:loc>
         </image:image>
         <image:image>
-            <image:loc>https://placehold.co/800x600/1a1b1f/f0a030?text=Residential+4</image:loc>
+            <image:loc>https://hughesandsons.com/gallery/2.jpg</image:loc>
         </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.1 at 2026-03-25T23:14:20.584Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v8.0.1 at 2026-03-29T01:10:13.401Z -->
